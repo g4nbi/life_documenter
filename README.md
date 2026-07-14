@@ -1,36 +1,48 @@
-# 🎬 Life Documenter
+# Life Documenter
 
-**Life Documenter** is a cinematic personal journaling app built with Flutter that helps you preserve life's meaningful moments in a beautiful and interactive way.
+Life Documenter adalah aplikasi jurnal digital yang membantu menyimpan momen-momen penting dalam hidup. Setiap kenangan dapat disimpan bersama foto, tanggal, lokasi, suasana hati (mood), dan diubah menjadi cerita bergaya dokumenter menggunakan AI (Google Gemini).
 
-Instead of writing ordinary diary entries, every memory becomes a documentary-style story enriched with photos, locations, emotions, and AI-generated narration.
-
----
-
-## ✨ Features
-
-- 📷 Capture memories with photos
-- 📍 Save the exact location of every memory
-- 😊 Record your mood and category
-- 📅 Organize memories by date and timeline
-- 🗺️ Interactive memories map
-- 🤖 AI-generated documentary stories (powered by Gemini)
-- 🌙 Beautiful cinematic dark theme
-- 💾 Offline-first storage using Hive
+Aplikasi ini dibangun menggunakan Flutter dan saat ini masih dalam tahap pengembangan.
 
 ---
 
-## 📱 Screens
+## Fitur
 
-- Onboarding
-- Timeline
-- Add Memory
-- Memory Detail
-- Memories Map
-- Settings
+- Menyimpan foto kenangan
+- Menambahkan lokasi pada setiap momen
+- Timeline kenangan
+- Peta interaktif seluruh kenangan
+- Kategori dan mood
+- Cerita dokumenter berbasis AI (Google Gemini)
+- Penyimpanan offline menggunakan Hive
 
 ---
 
-## 🛠 Built With
+## Instalasi
+
+Saat ini aplikasi hanya tersedia dalam bentuk file **IPA**.
+
+Untuk menginstalnya di iPhone, gunakan salah satu aplikasi sideload berikut:
+
+- SideStore
+- AltStore
+- Sideloadly
+- Scarlet
+
+### Langkah Instalasi
+
+1. Download file `LifeDocumenter.ipa`.
+2. Buka aplikasi sideload yang digunakan.
+3. Pilih menu **Install IPA**.
+4. Pilih file `LifeDocumenter.ipa`.
+5. Tunggu hingga proses instalasi selesai.
+6. Jalankan aplikasi dari Home Screen.
+
+> **Catatan:** Proses sideload memerlukan proses signing sesuai metode yang digunakan oleh aplikasi sideload pilihan Anda.
+
+---
+
+## Teknologi
 
 - Flutter
 - Dart
@@ -42,61 +54,22 @@ Instead of writing ordinary diary entries, every memory becomes a documentary-st
 
 ---
 
-## 🚀 Project Status
+## Status Pengembangan
 
-This project is currently under active development.
+Project ini masih dalam tahap pengembangan. Beberapa fitur akan terus ditambahkan dan disempurnakan pada versi berikutnya.
 
-Upcoming improvements include:
+Rencana pengembangan:
 
-- Voice memories
-- Video memories
-- Smart search
-- Memory collections
-- Cloud synchronization
-- Widgets
-- Timeline insights
-- Export documentary videos
-
----
-
-## 📸 Concept
-
-Imagine taking a photo during an unforgettable moment.
-
-Years later, instead of simply seeing an image, you reopen it and the app tells the story like a documentary:
-
-> *"On this rainy afternoon in Tokyo, you wandered through quiet streets with no destination in mind. Although the weather was gloomy, this became one of the most peaceful memories of your journey..."*
-
-Life Documenter transforms memories into stories you'll want to revisit.
+- Cloud Sync
+- Backup & Restore
+- Voice Memories
+- Video Memories
+- Smart Search
+- Export Documentary Story
+- Widget iOS
 
 ---
 
-## 📦 Installation
+## Lisensi
 
-```bash
-git clone https://github.com/yourusername/life_documenter.git
-
-cd life_documenter
-
-flutter pub get
-
-flutter run
-```
-
----
-
-## 🔑 Gemini API
-
-To enable AI-generated stories, configure your Gemini API key before running the application.
-
-Without an API key, the application will continue to work normally using local features.
-
----
-
-## 📄 License
-
-MIT License
-
----
-
-Made with ❤️ using Flutter.
+Project ini dibuat untuk tujuan pembelajaran dan pengembangan. Lisensi akan diperbarui seiring perkembangan project.
